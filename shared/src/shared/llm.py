@@ -12,7 +12,7 @@ def get_chat_model(
     **kwargs: Any,
 ) -> ChatOpenAI:
     return ChatOpenAI(
-        model=model or os.getenv("OPENAI_MODEL", "gpt-4o-mini"),
+        model=model or os.getenv("OPENAI_MODEL", "deepseek-flash"),
         api_key=require_env("OPENAI_API_KEY"),
         base_url=os.getenv("OPENAI_BASE_URL") or None,
         temperature=temperature,

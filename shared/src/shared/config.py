@@ -7,9 +7,9 @@ from dotenv import load_dotenv
 def find_repo_root(start: Path | None = None) -> Path:
     current = (start or Path(__file__)).resolve()
     for candidate in (current, *current.parents):
-        if (candidate / ".env.example").is_file() and (candidate / "tracks").is_dir():
+        if (candidate / ".env").is_file():
             return candidate
-    raise FileNotFoundError("Could not locate repo root; expected .env.example and tracks/")
+    raise FileNotFoundError("Could not locate repo root; expected .env (copy .env.example to .env)")
 
 
 REPO_ROOT = find_repo_root()

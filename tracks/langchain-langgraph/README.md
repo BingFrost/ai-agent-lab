@@ -37,12 +37,12 @@
 
 ### 阶段一：LangChain 核心（框架层）
 
-- [ ] **00-setup** — 环境与首次调用
+- [x] **00-setup** — 环境与首次调用
   - 必读：[Install](https://docs.langchain.com/oss/python/langchain/install) · [Quickstart](https://docs.langchain.com/oss/python/langchain/quickstart)
   - 动手：跑通 `00-setup/examples/hello_model.py`，对比 `.invoke()` 与 `.stream()`
   - 详见 [00-setup/README.md](00-setup/README.md)
 
-- [ ] **01-langchain-basics** — Models、Messages、结构化输出、流式
+- [x] **01-langchain-basics** — Models、Messages、结构化输出、流式
   - 必读：[Models](https://docs.langchain.com/oss/python/langchain/models) · [Messages](https://docs.langchain.com/oss/python/langchain/messages)
   - 查阅：[Structured output](https://docs.langchain.com/oss/python/langchain/structured-output) · [Streaming](https://docs.langchain.com/oss/python/langchain/streaming)
   - 课程：Academy *Introduction to LangChain*（选看）
